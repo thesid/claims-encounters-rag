@@ -55,6 +55,17 @@ See [.env.example](.env.example). **Never** expose `SUPABASE_SERVICE_ROLE_KEY` t
 - `eval/` — sparse vs dense comparison on synthetic qrels
 - `docs/` — architecture + evaluation write-ups
 
+## Publish to GitHub
+
+From your Mac (requires [GitHub CLI](https://cli.github.com/) logged in):
+
+```bash
+gh auth login
+./scripts/publish_to_github.sh
+```
+
+This creates a **public** repo named `claims-encounters-rag` under your account and pushes `main`.
+
 ## Notes
 
 - Solr core is created with `_default`; the API **auto-registers** fields on first request.
