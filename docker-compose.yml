@@ -1,0 +1,10 @@
+services:
+  solr:
+    image: solr:9.6
+    container_name: claims-solr
+    ports:
+      - "8983:8983"
+    command:
+      - solr-precreate
+      - claims
+      - /opt/solr/server/solr/configsets/_default
